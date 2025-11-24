@@ -1,0 +1,156 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f8ff;
+}
+
+/* TOP BAR */
+.topbar {
+    background: #00264d;
+    color: #ffffff;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    padding: 20px 30px;
+    border-bottom: 3px solid #004f91;
+}
+
+.logo {
+    height: 70px;
+    margin-right: 20px;
+}
+
+header h1 {
+    color: #003366;
+    font-weight: 700;
+}
+
+/* NAVIGATION */
+nav {
+    background: #004f91;
+}
+
+nav ul.menu {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul.menu > li {
+    position: relative;
+}
+
+nav ul.menu > li > a {
+    color: white;
+    text-decoration: none;
+    padding: 18px 25px;
+    display: block;
+    font-weight: 600;
+}
+
+nav ul.menu > li:hover {
+    background: #003d73;
+}
+
+/* SUBMENU */
+.submenu {
+    position: absolute;
+    background: #0066b3;
+    min-width: 180px;
+    list-style: none;
+    padding: 0;
+    display: none;
+}
+
+.menu li:hover .submenu {
+    display: block;
+}
+
+.submenu li a {
+    display: block;
+    padding: 12px 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.submenu li a:hover {
+    background: #00548c;
+}
+
+/* HERO SECTION */
+.hero {
+    background-image: url('img/campus.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-text {
+    background: rgba(0,0,0,0.55);
+    padding: 30px;
+    margin-left: 50px;
+    border-radius: 8px;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+    color: white;
+    margin: 0;
+}
+
+.hero-text p {
+    color: #d8e9ff;
+    margin: 8px 0 0 0;
+    font-size: 18px;
+}
+
+/* CONTENT */
+.content {
+    padding: 40px;
+}
+
+.content h2 {
+    font-size: 28px;
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* VIDEO */
+.video-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #00264d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
